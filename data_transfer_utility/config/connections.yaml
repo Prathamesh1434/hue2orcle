@@ -1,0 +1,30 @@
+# Database Connection Configurations
+# Note: In production, consider using a secure vault or environment variables for passwords.
+
+oracle:
+  PROD:
+    host: prod-oracle-host
+    port: 1521
+    service: PROD_SERVICE
+    user: prod_user
+    password: prod_password
+  UAT:
+    host: uat-oracle-host
+    port: 1521
+    service: UAT_SERVICE
+    user: uat_user
+    password: uat_password
+
+hive:
+  PROD:
+    host: prod-hive-host
+    port: 10000
+    database: default
+    user: hive_user
+    auth: NOSASL # or KERBEROS, LDAP, etc.
+  UAT:
+    host: uat-hive-host
+    port: 10000
+    database: default
+    user: hive_user
+    auth: NOSASL

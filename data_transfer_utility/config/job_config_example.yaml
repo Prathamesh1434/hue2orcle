@@ -1,0 +1,20 @@
+source:
+  system: oracle
+  environment: PROD
+  schema: HR
+  table: EMPLOYEES
+
+target:
+  system: hive
+  environment: UAT
+  schema: hr_uat
+  table: employees_copy
+
+# Optional: List of columns to mask (replace with 'XXXXX')
+pii_columns:
+  - email
+  - phone_number
+  - ssn
+
+mode: full   # full or incremental (framework ready)
+batch_size: 50000
